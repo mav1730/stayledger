@@ -1,5 +1,33 @@
+# Dependencies
 node_modules/
+
+# Environment and secrets (keep .env.example)
 .env
-.pgdata/
+.env.*
+!.env.example
 infra/.db-password
+
+# Local Postgres data directory
+.pgdata/
+
+# Logs and OS junk
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# Build / coverage / archives
+dist/
+build/
+coverage/
+*.zip
+*.tgz
+*.tar.gz
+
+# Editors / IDE
+.idea/
+.vscode/
+*.swp
+*~
